@@ -1,5 +1,7 @@
 # zVPN — Working Draft Specification (v0.1)
 
+![zVPN](assets/zvpn-banner.jpg)
+
 > [!IMPORTANT]
 > **Status & Transparency**
 >
